@@ -107,6 +107,8 @@ https://github.com/sitor-ai/frametell  , frametell 是优秀的项目，推荐�
 
 ## 快速开始
 
+如果只想先看效果、暂时不想配置本地 Node 与浏览器环境，可以直接[在浏览器里试跑「手绘讲解视频」](https://socialistic.ai/zh/skill/whiteboard-teacher-video-3b47b0?utm_source=github&utm_medium=readme&utm_campaign=20261204-vibe-knowledge-explainer&utm_content=hyperlink)（免 API key，输入主题或上传文档即可生成成片、SRT 字幕与逐页预览拼图，并在 Artifacts 中继续迭代修改）。
+
 ### 0. 克隆
 
 ```bash
